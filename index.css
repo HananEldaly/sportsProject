@@ -1,0 +1,102 @@
+
+
+:root{
+--main:#f8fafc;
+--border:#e0e0e0;
+--gray:#ECECF0;
+}
+body{
+    background-color: var(--main);
+    font-family: 'Inter', sans-serif;
+}
+nav{
+    
+    margin-top: 10px;
+    border-bottom: #e0e0e0 1px solid;
+}
+@media (max-width:734px) {
+    .right p
+    {
+        display: none;
+    }
+}
+@media (max-width:364px) {
+    .hide
+    {
+        display: none;
+    }
+}
+.left .img{
+font-size: xx-large;
+}
+.right >div{
+ border-radius: 8px;
+ padding: 7px 10px;
+ margin-left: 5px;
+}
+
+.right> div:hover{
+    background-color: #e0e0e0 !important;
+    color: black !important;
+}
+.active,
+.active:hover{
+ background-color: black !important;
+ color: #fff !important;
+
+}
+.active i{
+    color: #fff;
+}
+
+.line{
+    width: 100%;
+    height: 2px;
+    background-color: black;
+}
+
+.oneCard{
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    
+
+}
+.oneCard img{
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 40px;
+    width: 100%;
+}
+.news{
+    
+}
+.weather,
+.exchange,
+.live{
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    
+    padding: 20px;
+}
+.deg {
+ font-size: xx-large;
+}
+.tape{
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid var(--border);
+    background-color:#ECECF0;
+}
+.bord{
+     border: 1px solid var(--border);
+     border-radius: 15px;
+}
+
+.match{
+    background-color: var(--gray);
+    padding: 15px;
+}
+aside{
+  position: sticky;
+  top: 0;
+  align-self: start;
+}
