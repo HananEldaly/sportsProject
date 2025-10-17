@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportsPulse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="../styles/navbar.css">
+    <link rel="stylesheet" href="../styles/matches.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">⚽ SportsPulse</div>
+
+        <ul class="nav-links">
+            <li><a href="#"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+            <li><a href="./standingsTablePage.html"><i class="fa-solid fa-chart-line"></i> <span>Standings</span></a></li>
+            <li><a href="#Status"><i class="fa-solid fa-users"></i> <span>Status</span></a></li>
+            <li><a href="./matches.html"><i class="fa-solid fa-gear"></i> <span>Matches</span></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="page-headings">
+            <h1>Premier League Matches</h1>
+        <h2>2024/25 Season - All Matches</h2>
+        </div>
+        <div class="filters">
+            <i class="fa-solid fa-filter"></i>
+            <p>Filters</p>
+            <div class="filter-group">
+                <div class="filter-criteria">
+                    <label class="filter-group-name" for="teams">Filter by Team</label>
+                    <select name="teams" id="teams">
+                        <option value="manchester city">Manchester City</option>
+                        <option value="liverpool">Liverpool</option>
+                        <option value="arsenal">Arsenal</option>
+                        <option value="chelsea">Chelsea</option>
+                    </select>
+                </div>
+                <div class="filter-criteria">
+                    <label class="filter-group-name" for="teams">Filter by Date</label>
+                    <input type="date" name="" id="">
+                </div>
+
+            </div>
+        </div>
+        <div class="matches" id="matches">
+    </main>
+    <script src="../scripts/matches.js"></script>
+</body>
+
+</html>
