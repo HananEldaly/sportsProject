@@ -1,29 +1,20 @@
-// const weatherCity = "Cairo";
-// const weatherCountry = "EG";
-// const weatherApiKey = "988ad56ccfd321e626e8a3136de6003f";
-// const weatherApiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${weatherCity},${weatherCountry}&appid=${weatherApiKey}&units=metric`;
+const startDate = '2025-08-15';
+const endDate = '2025-10-17';
+const dateInput = document.getElementById("date");
+console.log(dateInput.textContent);
 
-// fetch(weatherApiUrl)
-//     .then(response => response.json())
-//     .then(data => {
-//         console.log(data);
-//         const temp = data.main.temp;
-//         const description = data.weather[0].description;
-//         console.log(description);
-        
-//     })
-//     .catch(error => console.log(error));
-
-const date = '2025-10-12';
 const sportsApiKey = 'd9426987c500c6a25cd80ca2c2660e8081b4103fea5616a771d7a843fbd8fd26';
-const sportsApiUrl = `https://apiv2.allsportsapi.com/football/?met=Fixtures&APIkey=${sportsApiKey}&from=${date}&to=${date}`;
+const sportsApiUrl = `https://apiv2.allsportsapi.com/football/?met=Fixtures&APIkey=${sportsApiKey}&from=${startDate}&to=${endDate}&leagueId=152`;
 
 const matchCardSection = document.getElementById('matches');
 
+const teams = document.getElementById("teams");
 
 fetch(sportsApiUrl)
     .then(response => response.json())
     .then(data => {
+
+
         console.log(data)
         const homeTeam = data.result[0].event_home_team;
         data.result.forEach(element => {
