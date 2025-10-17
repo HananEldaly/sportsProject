@@ -13,8 +13,6 @@ const teams = document.getElementById("teams");
 fetch(sportsApiUrl)
     .then(response => response.json())
     .then(data => {
-
-
         console.log(data)
         const homeTeam = data.result[0].event_home_team;
         data.result.forEach(element => {
@@ -91,6 +89,52 @@ fetch(sportsApiUrl)
         console.log(homeTeam);
     })
     .catch(error => console.log(error));
+
+    fetch(`https://apiv2.allsportsapi.com/football/?&met=Teams&leagueId=152&APIkey=${sportsApiKey}`)
+        .then(response => response.json())
+        .then(data => {
+            data.result.forEach(element => {
+                const option = document.createElement("option");
+                option.value = element.team_name;
+                option.textContent = element.team_name;
+                teams.appendChild(option);
+            })
+        })
+        .catch(error => console.log(error))
+
+
+
+
+
+
+
+        console.log(`https://apiv2.allsportsapi.com/football/?&met=Teams&leagueId=152&APIkey=${sportsApiKey}`);
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
     // <div class="match-card">
